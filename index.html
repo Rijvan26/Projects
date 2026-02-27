@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnakeRizz</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <script src="script.js" defer></script>
+</head>
+<body>
+ <main>
+    
+       <section >
+        <nav>
+        <div class="logo">
+            <img src="./src/gameicons/gameelogo.png" alt="">
+            <h3>
+            SnakeRizz
+            </h3>
+        </div>
+        <div class="links">
+            <div class="volumecontroller">
+                <label class="volumelabel" for="volumecontroll"> <span> 
+                <i id="volumeicon" class="ri-volume-up-fill"></i>
+
+                </span>
+                    <input type="range" id="volumecontroll" name="volumecontroll" min="0" max="100" value="50">
+                </label>
+            </div>
+        <button class="pausebtn">Pause Game</button>
+        </div>
+    </nav>
+        <div class="infos">
+            <div class=" info hscore">
+                <h3>High Score: <span id="high-score">0</span> </h3>
+            </div>
+            <div class=" info score">
+                <h3> Score: <span id="score">0</span> </h3>
+            </div>
+            <div class="info gtime">
+                <h3> Time: <span id="gtime">00-00</span> </h3>
+            </div>
+        </div>
+        <div class="gamefeild">
+            <!-- <div class="block"></div> -->
+        </div>
+    </section>
+    <div class="modal">
+        <div class="startgame">
+            <h3>Welcome to the SankeGame </h3>
+            <button class="btn startbtn">Start Game</button>
+        </div>
+        <div class="gameover">
+            <h3>Game over</h3>
+            <button class=" btn restartgame">Restart Game</button>
+        </div>
+    </div>
+ </main>
+</body>
+</html>
